@@ -5,7 +5,8 @@
     "build": "turbo run build",
     "dev": "turbo run dev",
     "verify": "oxlint .",
-    "verify:fix": "oxlint --fix ."
+    "verify:fix": "oxlint --fix .",
+    "update:effect": "git subtree pull --prefix=repos/effect https://github.com/Effect-TS/effect.git main --squash"
   },
   "devDependencies": {
     "@repo/lint-config": "workspace:*",
